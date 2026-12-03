@@ -1,6 +1,6 @@
 /* Konto service worker
    Bump CACHE each time you upload new files so phones pick up the changes. */
-const CACHE = 'konto-v515-upload-bill-received';
+const CACHE = 'konto-v521-signin-quicksale';
 const SHELL = [
   './',
   './index.html',
