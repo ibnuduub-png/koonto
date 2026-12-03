@@ -1,0 +1,1423 @@
+{
+ "app": "konto-items",
+ "version": 1,
+ "exportedAt": "2026-12-03T16:13:23.977Z",
+ "count": 85,
+ "items": [
+  {
+   "n": "10pc",
+   "c": 1100,
+   "p": "1300",
+   "w": "",
+   "e": [
+    "10pc",
+    "1300",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "1100"
+   ]
+  },
+  {
+   "n": "11 pcs",
+   "c": 0,
+   "p": "500",
+   "w": "",
+   "e": [
+    "11 pcs",
+    "500",
+    ""
+   ]
+  },
+  {
+   "n": "11pc",
+   "c": 520,
+   "p": "550",
+   "w": "",
+   "e": [
+    "11pc",
+    "550",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "520"
+   ]
+  },
+  {
+   "n": "5pc",
+   "c": 210,
+   "p": "230",
+   "w": "",
+   "e": [
+    "5pc",
+    "230",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "210"
+   ]
+  },
+  {
+   "n": "8 pcs",
+   "c": 0,
+   "p": "800",
+   "w": "",
+   "e": [
+    "8 pcs",
+    "800",
+    ""
+   ]
+  },
+  {
+   "n": "8pc",
+   "c": 750,
+   "p": "800",
+   "w": "",
+   "e": [
+    "8pc",
+    "800",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "750"
+   ]
+  },
+  {
+   "n": "8pc Heavy",
+   "c": 1050,
+   "p": "1100",
+   "w": "",
+   "e": [
+    "8pc Heavy",
+    "1100",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "1050"
+   ]
+  },
+  {
+   "n": "Babay shawl machele",
+   "c": 0,
+   "p": "370",
+   "w": "",
+   "e": [
+    "Babay shawl machele",
+    "370",
+    ""
+   ]
+  },
+  {
+   "n": "Baby Bag Large",
+   "c": 1250,
+   "p": "1300",
+   "w": "",
+   "e": [
+    "Baby Bag Large",
+    "1300",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "1250"
+   ]
+  },
+  {
+   "n": "Baby Bank Bottle",
+   "c": 1150,
+   "p": "1200",
+   "w": "",
+   "e": [
+    "Baby Bank Bottle",
+    "1200",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "1150"
+   ]
+  },
+  {
+   "n": "Baby Carrier -seat",
+   "c": 1400,
+   "p": "1600",
+   "w": "",
+   "e": [
+    "Baby Carrier -seat",
+    "1600",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "1400"
+   ]
+  },
+  {
+   "n": "Baby Gift Box Small",
+   "c": 330,
+   "p": "350",
+   "w": "",
+   "e": [
+    "Baby Gift Box Small",
+    "350",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "330"
+   ]
+  },
+  {
+   "n": "Baby Rocker",
+   "c": 2150,
+   "p": "2250",
+   "w": "",
+   "e": [
+    "Baby Rocker",
+    "2250",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "2150"
+   ]
+  },
+  {
+   "n": "Baby shawl butterfly",
+   "c": 0,
+   "p": "280",
+   "w": "",
+   "e": [
+    "Baby shawl butterfly",
+    "280",
+    ""
+   ]
+  },
+  {
+   "n": "Baby Turbans",
+   "c": 120,
+   "p": "150",
+   "w": "",
+   "e": [
+    "Baby Turbans",
+    "150",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "120"
+   ]
+  },
+  {
+   "n": "Babysitter",
+   "c": 2150,
+   "p": "2250",
+   "w": "",
+   "e": [
+    "Babysitter",
+    "2250",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "2150"
+   ]
+  },
+  {
+   "n": "Bag Jeans",
+   "c": 320,
+   "p": "350",
+   "w": "",
+   "e": [
+    "Bag Jeans",
+    "350",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "320"
+   ]
+  },
+  {
+   "n": "Bedcover",
+   "c": 70,
+   "p": "100",
+   "w": "",
+   "e": [
+    "Bedcover",
+    "100",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "70"
+   ]
+  },
+  {
+   "n": "Bedsheets Shuley",
+   "c": 280,
+   "p": "300",
+   "w": "",
+   "e": [
+    "Bedsheets Shuley",
+    "300",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "280"
+   ]
+  },
+  {
+   "n": "Blanket Shuley",
+   "c": 310,
+   "p": "330",
+   "w": "",
+   "e": [
+    "Blanket Shuley",
+    "330",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "310"
+   ]
+  },
+  {
+   "n": "Boysuit Diiq",
+   "c": 190,
+   "p": "210",
+   "w": "",
+   "e": [
+    "Boysuit Diiq",
+    "210",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "190"
+   ]
+  },
+  {
+   "n": "Boysuit Flipo",
+   "c": 300,
+   "p": "320",
+   "w": "",
+   "e": [
+    "Boysuit Flipo",
+    "320",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "300"
+   ]
+  },
+  {
+   "n": "Boysuit Jeysh",
+   "c": 185,
+   "p": "200",
+   "w": "",
+   "e": [
+    "Boysuit Jeysh",
+    "200",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "185"
+   ]
+  },
+  {
+   "n": "Breast Pads",
+   "c": 250,
+   "p": "300",
+   "w": "",
+   "e": [
+    "Breast Pads",
+    "300",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "250"
+   ]
+  },
+  {
+   "n": "Breast Pump Electric",
+   "c": 950,
+   "p": "1000",
+   "w": "",
+   "e": [
+    "Breast Pump Electric",
+    "1000",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "950"
+   ]
+  },
+  {
+   "n": "Breast Pump Manual",
+   "c": 500,
+   "p": "500",
+   "w": "",
+   "e": [
+    "Breast Pump Manual",
+    "500",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "500"
+   ]
+  },
+  {
+   "n": "Carekit Small",
+   "c": 280,
+   "p": "300",
+   "w": "",
+   "e": [
+    "Carekit Small",
+    "300",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "280"
+   ]
+  },
+  {
+   "n": "Co-sleeper",
+   "c": 1100,
+   "p": "1380",
+   "w": "",
+   "e": [
+    "Co-sleeper",
+    "1380",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "1100"
+   ]
+  },
+  {
+   "n": "Creakit Large",
+   "c": 650,
+   "p": "700",
+   "w": "",
+   "e": [
+    "Creakit Large",
+    "700",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "650"
+   ]
+  },
+  {
+   "n": "Diaper Bags",
+   "c": 960,
+   "p": "1000",
+   "w": "",
+   "e": [
+    "Diaper Bags",
+    "1000",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "960"
+   ]
+  },
+  {
+   "n": "Fidha Arts",
+   "c": 370,
+   "p": "400",
+   "w": "",
+   "e": [
+    "Fidha Arts",
+    "400",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "370"
+   ]
+  },
+  {
+   "n": "Fidha Daday-momy",
+   "c": 400,
+   "p": "450",
+   "w": "",
+   "e": [
+    "Fidha Daday-momy",
+    "450",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "400"
+   ]
+  },
+  {
+   "n": "Fidha M-friday",
+   "c": 170,
+   "p": "200",
+   "w": "",
+   "e": [
+    "Fidha M-friday",
+    "200",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "170"
+   ]
+  },
+  {
+   "n": "Fidha Tie",
+   "c": 430,
+   "p": "450",
+   "w": "",
+   "e": [
+    "Fidha Tie",
+    "450",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "430"
+   ]
+  },
+  {
+   "n": "Flunnel 4-pc",
+   "c": 420,
+   "p": "450",
+   "w": "",
+   "e": [
+    "Flunnel 4-pc",
+    "450",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "420"
+   ]
+  },
+  {
+   "n": "Flunnel 6pc",
+   "c": 680,
+   "p": "700",
+   "w": "",
+   "e": [
+    "Flunnel 6pc",
+    "700",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "680"
+   ]
+  },
+  {
+   "n": "Gift Box Large",
+   "c": 430,
+   "p": "450",
+   "w": "",
+   "e": [
+    "Gift Box Large",
+    "450",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "430"
+   ]
+  },
+  {
+   "n": "Heavy Blankets",
+   "c": 720,
+   "p": "750",
+   "w": "",
+   "e": [
+    "Heavy Blankets",
+    "750",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "720"
+   ]
+  },
+  {
+   "n": "Heavy Romba",
+   "c": 720,
+   "p": "750",
+   "w": "",
+   "e": [
+    "Heavy Romba",
+    "750",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "720"
+   ]
+  },
+  {
+   "n": "Invantino -kofia",
+   "c": 1600,
+   "p": "1700",
+   "w": "",
+   "e": [
+    "Invantino -kofia",
+    "1700",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "1600"
+   ]
+  },
+  {
+   "n": "Juba 3pc",
+   "c": 370,
+   "p": "400",
+   "w": "",
+   "e": [
+    "Juba 3pc",
+    "400",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "370"
+   ]
+  },
+  {
+   "n": "Jubba Small",
+   "c": 280,
+   "p": "300",
+   "w": "",
+   "e": [
+    "Jubba Small",
+    "300",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "280"
+   ]
+  },
+  {
+   "n": "Kikoi Kr",
+   "c": 400,
+   "p": "430",
+   "w": "",
+   "e": [
+    "Kikoi Kr",
+    "430",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "400"
+   ]
+  },
+  {
+   "n": "Kikoi Masai",
+   "c": 330,
+   "p": "360",
+   "w": "",
+   "e": [
+    "Kikoi Masai",
+    "360",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "330"
+   ]
+  },
+  {
+   "n": "Kofia ABC&VIP",
+   "c": 760,
+   "p": "800",
+   "w": "",
+   "e": [
+    "Kofia ABC&VIP",
+    "800",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "760"
+   ]
+  },
+  {
+   "n": "Leeso Baati",
+   "c": 220,
+   "p": "250",
+   "w": "",
+   "e": [
+    "Leeso Baati",
+    "250",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "220"
+   ]
+  },
+  {
+   "n": "Liner",
+   "c": 0,
+   "p": "450",
+   "w": "",
+   "e": [
+    "Liner",
+    "450",
+    ""
+   ]
+  },
+  {
+   "n": "Masai Butterfly",
+   "c": 500,
+   "p": "550",
+   "w": "",
+   "e": [
+    "Masai Butterfly",
+    "550",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "500"
+   ]
+  },
+  {
+   "n": "Masai Simba",
+   "c": 400,
+   "p": "430",
+   "w": "",
+   "e": [
+    "Masai Simba",
+    "430",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "400"
+   ]
+  },
+  {
+   "n": "Mittings",
+   "c": 450,
+   "p": "550",
+   "w": "",
+   "e": [
+    "Mittings",
+    "550",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "450"
+   ]
+  },
+  {
+   "n": "Moya Pads X-L",
+   "c": 600,
+   "p": "650",
+   "w": "",
+   "e": [
+    "Moya Pads X-L",
+    "650",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "600"
+   ]
+  },
+  {
+   "n": "Moyo Pads Medium Large",
+   "c": 550,
+   "p": "600",
+   "w": "",
+   "e": [
+    "Moyo Pads Medium Large",
+    "600",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "550"
+   ]
+  },
+  {
+   "n": "Moyo Pads Small Medium",
+   "c": 500,
+   "p": "550",
+   "w": "",
+   "e": [
+    "Moyo Pads Small Medium",
+    "550",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "500"
+   ]
+  },
+  {
+   "n": "Net Dotted&Flowers",
+   "c": 600,
+   "p": "750",
+   "w": "",
+   "e": [
+    "Net Dotted&Flowers",
+    "750",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "600"
+   ]
+  },
+  {
+   "n": "Net Round",
+   "c": 260,
+   "p": "300",
+   "w": "",
+   "e": [
+    "Net Round",
+    "300",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "260"
+   ]
+  },
+  {
+   "n": "Nursing Pillow 1pc",
+   "c": 650,
+   "p": "750",
+   "w": "",
+   "e": [
+    "Nursing Pillow 1pc",
+    "750",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "650"
+   ]
+  },
+  {
+   "n": "Nursing Pillow 3pc",
+   "c": 700,
+   "p": "850",
+   "w": "",
+   "e": [
+    "Nursing Pillow 3pc",
+    "850",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "700"
+   ]
+  },
+  {
+   "n": "Onsis",
+   "c": 700,
+   "p": "750",
+   "w": "",
+   "e": [
+    "Onsis",
+    "750",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "700"
+   ]
+  },
+  {
+   "n": "Romba Lite",
+   "c": 450,
+   "p": "500",
+   "w": "",
+   "e": [
+    "Romba Lite",
+    "500",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "450"
+   ]
+  },
+  {
+   "n": "Shawl Blankets",
+   "c": 670,
+   "p": "700",
+   "w": "",
+   "e": [
+    "Shawl Blankets",
+    "700",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "670"
+   ]
+  },
+  {
+   "n": "Shawl Pumper Dotted",
+   "c": 670,
+   "p": "700",
+   "w": "",
+   "e": [
+    "Shawl Pumper Dotted",
+    "700",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "670"
+   ]
+  },
+  {
+   "n": "Shawl Pumpers Plain",
+   "c": 650,
+   "p": "700",
+   "w": "",
+   "e": [
+    "Shawl Pumpers Plain",
+    "700",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "650"
+   ]
+  },
+  {
+   "n": "Shawl Zip",
+   "c": 860,
+   "p": "900",
+   "w": "",
+   "e": [
+    "Shawl Zip",
+    "900",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "860"
+   ]
+  },
+  {
+   "n": "Shawl Zip Star",
+   "c": 780,
+   "p": "800",
+   "w": "",
+   "e": [
+    "Shawl Zip Star",
+    "800",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "780"
+   ]
+  },
+  {
+   "n": "Socks 0-2",
+   "c": 160,
+   "p": "180",
+   "w": "",
+   "e": [
+    "Socks 0-2",
+    "180",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "160"
+   ]
+  },
+  {
+   "n": "Socks 1-3",
+   "c": 185,
+   "p": "200",
+   "w": "",
+   "e": [
+    "Socks 1-3",
+    "200",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "185"
+   ]
+  },
+  {
+   "n": "Socks 4-6",
+   "c": 200,
+   "p": "220",
+   "w": "",
+   "e": [
+    "Socks 4-6",
+    "220",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "200"
+   ]
+  },
+  {
+   "n": "Socks 6 pack",
+   "c": 360,
+   "p": "400",
+   "w": "",
+   "e": [
+    "Socks 6 pack",
+    "400",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "360"
+   ]
+  },
+  {
+   "n": "Surwal Makojo Hema",
+   "c": 300,
+   "p": "350",
+   "w": "",
+   "e": [
+    "Surwal Makojo Hema",
+    "350",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "300"
+   ]
+  },
+  {
+   "n": "Surwal Makojo Kaleley",
+   "c": 350,
+   "p": "400",
+   "w": "",
+   "e": [
+    "Surwal Makojo Kaleley",
+    "400",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "350"
+   ]
+  },
+  {
+   "n": "Surwal Makojo Net",
+   "c": 350,
+   "p": "400",
+   "w": "",
+   "e": [
+    "Surwal Makojo Net",
+    "400",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "350"
+   ]
+  },
+  {
+   "n": "Surwal Makojo Plastic",
+   "c": 170,
+   "p": "200",
+   "w": "",
+   "e": [
+    "Surwal Makojo Plastic",
+    "200",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "170"
+   ]
+  },
+  {
+   "n": "Sweater Fzy",
+   "c": 520,
+   "p": "550",
+   "w": "",
+   "e": [
+    "Sweater Fzy",
+    "550",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "520"
+   ]
+  },
+  {
+   "n": "Sweater Handmade",
+   "c": 180,
+   "p": "200",
+   "w": "",
+   "e": [
+    "Sweater Handmade",
+    "200",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "180"
+   ]
+  },
+  {
+   "n": "Sweater suit",
+   "c": 250,
+   "p": "270",
+   "w": "",
+   "e": [
+    "Sweater suit",
+    "270",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "250"
+   ]
+  },
+  {
+   "n": "Tie pants Colored",
+   "c": 220,
+   "p": "250",
+   "w": "",
+   "e": [
+    "Tie pants Colored",
+    "250",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "220"
+   ]
+  },
+  {
+   "n": "Tie pants Hemma",
+   "c": 50,
+   "p": "60",
+   "w": "",
+   "e": [
+    "Tie pants Hemma",
+    "60",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "50"
+   ]
+  },
+  {
+   "n": "Toto Wrap",
+   "c": 500,
+   "p": "650",
+   "w": "",
+   "e": [
+    "Toto Wrap",
+    "650",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "500"
+   ]
+  },
+  {
+   "n": "Tracksuit HB",
+   "c": 190,
+   "p": "220",
+   "w": "",
+   "e": [
+    "Tracksuit HB",
+    "220",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "190"
+   ]
+  },
+  {
+   "n": "Tracksuit Heavy",
+   "c": 430,
+   "p": "450",
+   "w": "",
+   "e": [
+    "Tracksuit Heavy",
+    "450",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "430"
+   ]
+  },
+  {
+   "n": "Vest Large",
+   "c": 370,
+   "p": "400",
+   "w": "",
+   "e": [
+    "Vest Large",
+    "400",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "370"
+   ]
+  },
+  {
+   "n": "Vest Small",
+   "c": 270,
+   "p": "300",
+   "w": "",
+   "e": [
+    "Vest Small",
+    "300",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "270"
+   ]
+  },
+  {
+   "n": "Vest Yellow",
+   "c": 170,
+   "p": "200",
+   "w": "",
+   "e": [
+    "Vest Yellow",
+    "200",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "170"
+   ]
+  },
+  {
+   "n": "Washable Diapers",
+   "c": 220,
+   "p": "250",
+   "w": "",
+   "e": [
+    "Washable Diapers",
+    "250",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "220"
+   ]
+  },
+  {
+   "n": "Washcloth",
+   "c": 145.8,
+   "p": "200",
+   "w": "",
+   "e": [
+    "Washcloth",
+    "200",
+    "",
+    "",
+    "",
+    [],
+    null,
+    null,
+    "145.8"
+   ]
+  }
+ ]
+}
