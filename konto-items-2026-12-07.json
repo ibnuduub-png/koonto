@@ -1,8 +1,8 @@
 {
  "app": "konto-items",
  "version": 1,
- "exportedAt": "2026-12-07T06:44:17.431Z",
- "count": 127,
+ "exportedAt": "2026-12-07T10:12:52.746Z",
+ "count": 130,
  "items": [
   {
    "n": "10pc",
@@ -397,6 +397,25 @@
     null,
     null,
     "310"
+   ]
+  },
+  {
+   "n": "Blanket Shuley Lagrge",
+   "c": 530,
+   "p": "550",
+   "w": "",
+   "e": [
+    "Blanket Shuley Lagrge",
+    "550",
+    "",
+    "",
+    "",
+    [],
+    null,
+    {
+     "z": false
+    },
+    "530"
    ]
   },
   {
@@ -1043,8 +1062,21 @@
     "",
     [],
     null,
-    null,
+    {
+     "z": false
+    },
     "650"
+   ]
+  },
+  {
+   "n": "Kitnge pc",
+   "c": 0,
+   "p": "250",
+   "w": "",
+   "e": [
+    "Kitnge pc",
+    "250",
+    ""
    ]
   },
   {
@@ -1191,6 +1223,25 @@
     null,
     null,
     "220"
+   ]
+  },
+  {
+   "n": "Leeso lite",
+   "c": 210,
+   "p": "230",
+   "w": "",
+   "e": [
+    "Leeso lite",
+    "230",
+    "",
+    "",
+    "",
+    [],
+    null,
+    {
+     "z": false
+    },
+    "210"
    ]
   },
   {
